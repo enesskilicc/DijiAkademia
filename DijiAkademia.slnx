@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/DijiAkademia.Api/">
+    <Project Path="src/Dijiakademia.Api/Dijiakademia.Api.csproj" />
+  </Folder>
+  <Folder Name="/Dijiakademia.Application/">
+    <Project Path="src/Dijiakademia.Application/Dijiakademia.Application.csproj" Id="62173461-abd7-487e-8486-9e5c20942200" />
+  </Folder>
+  <Folder Name="/Dijiakademia.Domain/">
+    <Project Path="src/Dijiakademia.Domain/Dijiakademia.Domain.csproj" Id="f3fad82d-6b9a-466c-90ec-f31805c86d7d" />
+  </Folder>
+  <Folder Name="/Dijiakademia.Infrastructure/">
+    <Project Path="src/Dijiakademia.Infrastructure/Dijiakademia.Infrastructure.csproj" Id="28422e4e-397a-463a-9511-96f50b5b84f8" />
+  </Folder>
+  <Folder Name="/Dijiakademia.Web/">
+    <Project Path="src/Dijiakademia.Web/Dijiakademia.Web.csproj" Id="4d6209f1-8faa-4cdb-acdf-39d1db4193cc" />
+  </Folder>
+</Solution>
